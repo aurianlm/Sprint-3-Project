@@ -1,0 +1,294 @@
+<!--
+SPRINT #3 NEW JAVASCRIPT FEATURE DOCUMENTATION (information.html):
+- New JS Feature #2 - Materialize Tooltips (Interactive Hardware & Metric Definitions):
+  - HTML Tooltipped Elements: Lines 178 - 203 in information.html
+  - JavaScript Initialization: Lines 34 - 36 in script.js
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Information | AI Sports</title>
+
+    <!-- Materialize CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="grey lighten-4">
+
+    <!-- Navigation -->
+    <nav class="blue darken-4">
+        <div class="nav-wrapper container">
+            <a href="index.html" class="brand-logo">
+                <i class="material-icons left">sports_score</i>AI Sports
+            </a>
+            <a href="#" data-target="mobile-menu" class="sidenav-trigger">
+                <i class="material-icons">menu</i>
+            </a>
+            <ul class="right hide-on-med-and-down">
+                <li><a href="index.html">Home</a></li>
+                <li class="active"><a href="information.html">Information</a></li>
+                <li><a href="FAQ.html">FAQ</a></li>
+                <li><a href="AboutUs.html">About Us</a></li>
+                <li><a href="ContactUs.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <ul class="sidenav" id="mobile-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="information.html">Information</a></li>
+        <li><a href="FAQ.html">FAQ</a></li>
+        <li><a href="AboutUs.html">About Us</a></li>
+        <li><a href="ContactUs.html">Contact Us</a></li>
+    </ul>
+
+    <main class="container section">
+
+        <h2>Information</h2>
+        <p class="flow-text">
+            Exploring tactical strategies of artificial intelligence in athletic
+            performance tracking, tactical optimization, and load-management
+            injury prevention.
+        </p>
+
+        <div class="divider"></div>
+
+        <section class="section">
+            <h4>1. Advanced Performance Analytics &amp; Tracking</h4>
+            <p>
+                Modern sports analytics rely on computer vision and wearable
+                IoT sensors to capture biomechanical data in real time. AI models
+                convert raw positional data into tactical intelligence, enabling
+                coaches to evaluate player positioning, movement, and performance.
+            </p>
+
+            <!-- Materialize Card Components -->
+            <div class="row">
+
+                <div class="col s12 m4">
+                    <div class="card">
+                        <div class="card-image">
+                            <img class="card-photo"
+                                src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=80"
+                                alt="Athlete training">
+                        </div>
+                        <div class="card-content">
+                            <span class="card-title">Biomechanical Tracking</span>
+                            <p>
+                                Technology measures how athletes move during
+                                practices, workouts, and competitions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col s12 m4">
+                    <div class="card">
+                        <div class="card-image">
+                            <img class="card-photo"
+                                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
+                                alt="Data dashboard">
+                        </div>
+                        <div class="card-content">
+                            <span class="card-title">Real-Time Dashboards</span>
+                            <p>
+                                Dashboards collect and display performance data
+                                such as heart rate, speed, and distance.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col s12 m4">
+                    <div class="card">
+                        <div class="card-image">
+                            <img class="card-photo"
+                                src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=800&q=80"
+                                alt="Soccer match">
+                        </div>
+                        <div class="card-content">
+                            <span class="card-title">Optical Motion Capture</span>
+                            <p>
+                                Camera systems can track player positions and
+                                movements without wearable devices.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section class="section">
+            <h4>2. AI-Driven Injury Prevention &amp; Load Management</h4>
+            <p>
+                Predictive machine learning models can monitor movement,
+                heart rate variability, joint stress, and fatigue. Medical
+                teams can use this information to help athletes recover
+                and lower their risk of injury.
+            </p>
+
+            <div class="row">
+                <div class="col s12 m4">
+                    <div class="card-panel white">
+                        <i class="material-icons medium blue-text">bedtime</i>
+                        <h5>Fatigue Monitoring</h5>
+                        <p>Monitoring sleep, heart rate, and workload can help identify overtraining risks.</p>
+                    </div>
+                </div>
+
+                <div class="col s12 m4">
+                    <div class="card-panel white">
+                        <i class="material-icons medium blue-text">speed</i>
+                        <h5>Sprint Kinetics</h5>
+                        <p>Stride length, ground contact time, and force can be analyzed to understand sprint mechanics.</p>
+                    </div>
+                </div>
+
+                <div class="col s12 m4">
+                    <div class="card-panel white">
+                        <i class="material-icons medium blue-text">analytics</i>
+                        <h5>Injury Algorithms</h5>
+                        <p>Historical workload and movement data can help identify possible risk patterns.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPRINT #3 NEW JS FEATURE #2: Materialize Tooltips on Table Items -->
+        <section class="section">
+            <h4>Examples of AI Sports Technology</h4>
+            <p class="grey-text text-darken-1">Hover over or tap any underlined technology below for real-world hardware examples.</p>
+
+            <div class="responsive-table">
+                <table class="striped highlight centered">
+                    <thead>
+                        <tr>
+                            <th>Technology</th>
+                            <th>What It Measures</th>
+                            <th>Possible Use</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>
+                                <span class="tooltipped tooltip-term" data-position="top" data-tooltip="Example: Catapult GPS vests &amp; WHOOP biometric straps">
+                                    Wearable Sensors
+                                </span>
+                            </td>
+                            <td>Heart rate, speed, workload</td>
+                            <td>Monitor training and recovery</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <span class="tooltipped tooltip-term" data-position="top" data-tooltip="Example: Hawk-Eye optical tracking &amp; Second Spectrum cameras">
+                                    Computer Vision
+                                </span>
+                            </td>
+                            <td>Position and movement</td>
+                            <td>Evaluate technique and tactics</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <span class="tooltipped tooltip-term" data-position="top" data-tooltip="Example: Zone7 &amp; Kitman Labs machine learning risk models">
+                                    Predictive Analytics
+                                </span>
+                            </td>
+                            <td>Performance data patterns</td>
+                            <td>Identify possible fatigue risks</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Sprint #2 Materialize Tabs -->
+        <section class="section">
+            <h4>Learn More About AI in Sports</h4>
+
+            <div class="row">
+                <div class="col s12">
+                    <ul class="tabs">
+                        <li class="tab col s4"><a class="active" href="#tracking">Tracking</a></li>
+                        <li class="tab col s4"><a href="#prevention">Prevention</a></li>
+                        <li class="tab col s4"><a href="#strategy">Strategy</a></li>
+                    </ul>
+                </div>
+
+                <div id="tracking" class="col s12 tab-panel">
+                    <p>Tracking tools collect information about athlete movement and performance.</p>
+                </div>
+
+                <div id="prevention" class="col s12 tab-panel">
+                    <p>Workload and fatigue information can help coaches make recovery decisions.</p>
+                </div>
+
+                <div id="strategy" class="col s12 tab-panel">
+                    <p>Teams can review game data to evaluate tactics, positioning, and performance trends.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sprint #2 Materialize Modal -->
+        <div class="center-align section">
+            <a class="waves-effect waves-light btn blue darken-3 modal-trigger" href="#sources-modal">
+                View Resources
+            </a>
+        </div>
+
+        <div id="sources-modal" class="modal">
+            <div class="modal-content">
+                <h4>Key Resources &amp; References</h4>
+                <ul class="collection">
+                    <li class="collection-item">
+                        <a href="https://sportai.com" target="_blank" rel="noopener noreferrer">SportAI Platform</a>
+                    </li>
+                    <li class="collection-item">
+                        <a href="https://www.espn.com/mlb/story/_/id/46357017/mlb-approves-robot-umpires-2026-part-challenge-system" target="_blank" rel="noopener noreferrer">ESPN - MLB Robot Umpires</a>
+                    </li>
+                    <li class="collection-item">
+                        <a href="https://www.clnsmedia.com/the-future-of-ai-in-sports-how-technology-is-reshaping-the-industry/" target="_blank" rel="noopener noreferrer">CLNS Media - The Future of AI in Sports</a>
+                    </li>
+                    <li class="collection-item">
+                        <a href="https://www.geniussports.com/geniusiq/" target="_blank" rel="noopener noreferrer">Genius Sports - GeniusIQ</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <a href="#!" class="modal-close btn-flat">Close</a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="page-footer blue darken-4">
+        <div class="container">
+            <h5>AI Sports Technology</h5>
+            <p>Using technology to support athletic performance, strategy, and player health.</p>
+            <p>
+                <a href="index.html">Home</a> |
+                <a href="information.html">Information</a> |
+                <a href="FAQ.html">FAQ</a> |
+                <a href="AboutUs.html">About Us</a> |
+                <a href="ContactUs.html">Contact Us</a>
+            </p>
+        </div>
+        <div class="footer-copyright">
+            <div class="container">© 2026 AI Sports Technology</div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!--
+SPRINT #3 NEW JAVASCRIPT FEATURES & PROGRAM DOCUMENTATION (index.html):
+1. Input-Process-Output JS Program ("AI Training Load & Injury Risk Analyzer"):
+   - HTML Inputs, Button & Output Text Boxes: Lines 114 - 196 in index.html
+   - JavaScript Variables, Conditionals & Loop Logic: Lines 41 - 117 in script.js
+2. New JS Feature #1 - Materialize ScrollSpy (Quick Section Navigation):
+   - HTML ScrollSpy Menu & Section Anchors: Lines 54 - 63, Line 68, Line 112, Line 201 in index.html
+   - JavaScript Initialization: Lines 29 - 32 in script.js
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | AI Sports</title>
+
+    <!-- Materialize CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="grey lighten-4">
+
+    <!-- Navigation -->
+    <nav class="blue darken-4">
+        <div class="nav-wrapper container">
+            <a href="index.html" class="brand-logo">
+                <i class="material-icons left">sports_score</i>AI Sports
+            </a>
+            <a href="#" data-target="mobile-menu" class="sidenav-trigger">
+                <i class="material-icons">menu</i>
+            </a>
+            <ul class="right hide-on-med-and-down">
+                <li class="active"><a href="index.html">Home</a></li>
+                <li><a href="Information.html">Information</a></li>
+                <li><a href="FAQ.html">FAQ</a></li>
+                <li><a href="AboutUs.html">About Us</a></li>
+                <li><a href="ContactUs.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <ul class="sidenav" id="mobile-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Information.html">Information</a></li>
+        <li><a href="FAQ.html">FAQ</a></li>
+        <li><a href="AboutUs.html">About Us</a></li>
+        <li><a href="ContactUs.html">Contact Us</a></li>
+    </ul>
+
+    <!-- SPRINT #3 NEW JS FEATURE #1: Materialize ScrollSpy Quick-Jump Bar -->
+    <div class="blue darken-2 white-text spy-bar">
+        <div class="container">
+            <ul class="section table-of-contents spy-links center-align">
+                <li><a href="#showcase-section">AI Showcase</a></li>
+                <li><a href="#analyzer-section">AI Load Analyzer</a></li>
+                <li><a href="#pillars-section">Core Pillars</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section blue darken-3 white-text center-align">
+        <div class="container">
+            <h1 class="hero-title">Revolutionizing Athletics with AI</h1>
+            <p class="flow-text">
+                Empowering athletes, coaches, and sports organizations with
+                real-time performance analytics and predictive intelligence.
+            </p>
+            <a href="#analyzer-section" class="btn-large blue lighten-1 waves-effect">
+                Try AI Load Analyzer
+                <i class="material-icons right">analytics</i>
+            </a>
+        </div>
+    </section>
+
+    <main class="container section">
+
+        <!-- ScrollSpy Target 1 -->
+        <section id="showcase-section" class="section scrollspy">
+            <h4 class="center-align">AI in Sports: See What's Possible</h4>
+            <p class="center-align flow-text">
+                Technology can help teams understand performance, manage workloads,
+                and make better decisions.
+            </p>
+
+            <!-- Sprint #2 Slideshow -->
+            <div class="slider">
+                <ul class="slides">
+                    <li>
+                        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=80" alt="Athlete running">
+                        <div class="caption center-align">
+                            <h3>Performance Tracking</h3>
+                            <h5>Understand athletic performance.</h5>
+                        </div>
+                    </li>
+
+                    <li>
+                        <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1600&q=80" alt="Soccer players">
+                        <div class="caption left-align">
+                            <h3>Game Strategy</h3>
+                            <h5>Use data to support decisions.</h5>
+                        </div>
+                    </li>
+
+                    <li>
+                        <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1600&q=80" alt="Athletes training">
+                        <div class="caption right-align">
+                            <h3>Training Insights</h3>
+                            <h5>Track training and development.</h5>
+                        </div>
+                    </li>
+
+                    <li>
+                        <img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=1600&q=80" alt="Athlete swimming">
+                        <div class="caption center-align">
+                            <h3>Injury Prevention</h3>
+                            <h5>Monitor workload and fatigue.</h5>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- SPRINT #3 REQUIREMENT 01: Input-Process-Output JavaScript Program -->
+        <section id="analyzer-section" class="section scrollspy">
+            <div class="card-panel white z-depth-2">
+                <h4 class="center-align blue-text text-darken-4">
+                    <i class="material-icons">insights</i> AI Training Load &amp; Injury Risk Analyzer
+                </h4>
+                <p class="center-align">
+                    Enter an athlete's weekly training metrics below to simulate how AI models evaluate workload and fatigue risk.
+                </p>
+
+                <div class="row">
+                    <!-- INPUT 1: Dropdown -->
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix">sports</i>
+                        <select id="sport-type">
+                            <option value="1.2">Soccer / Lacrosse (High Sprint Load)</option>
+                            <option value="1.3">Football / Basketball (High Impact)</option>
+                            <option value="1.0">Track / Swimming (Endurance)</option>
+                            <option value="1.1">Equestrian / Tennis (Agility &amp; Core)</option>
+                        </select>
+                        <label for="sport-type">1. Select Sport Category</label>
+                    </div>
+
+                    <!-- INPUT 2: Text/Number Box -->
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix">schedule</i>
+                        <input type="number" id="training-hours" min="1" max="40" value="12">
+                        <label class="active" for="training-hours">2. Weekly Training Hours (1–40)</label>
+                    </div>
+
+                    <!-- INPUT 3: Dropdown -->
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix">speed</i>
+                        <select id="intensity-level">
+                            <option value="1">Low (Recovery / Light Drills)</option>
+                            <option value="2" selected>Moderate (Standard Practice)</option>
+                            <option value="3">High (Scrimmages / Sprint Conditioning)</option>
+                            <option value="4">Peak (Tournament / Game Week)</option>
+                        </select>
+                        <label for="intensity-level">3. Session Intensity Level</label>
+                    </div>
+
+                    <!-- INPUT 4: Text/Number Box -->
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix">bedtime</i>
+                        <input type="number" id="sleep-hours" min="3" max="12" step="0.5" value="7.5">
+                        <label class="active" for="sleep-hours">4. Average Nightly Sleep Hours (3–12)</label>
+                    </div>
+                </div>
+
+                <!-- PROCESS TRIGGER BUTTON -->
+                <div class="center-align">
+                    <button id="calculate-load-btn" type="button" class="btn-large waves-effect waves-light blue darken-3">
+                        Analyze Athlete Load
+                        <i class="material-icons right">memory</i>
+                    </button>
+                </div>
+
+                <!-- OUTPUT DESIGNATED TEXT BOXES -->
+                <div class="row output-box-row">
+                    <div class="input-field col s12 m4">
+                        <input type="text" id="output-score" readonly placeholder="Click Analyze above">
+                        <label class="active" for="output-score">7-Day Cumulative AI Load Score</label>
+                    </div>
+
+                    <div class="input-field col s12 m4">
+                        <input type="text" id="output-risk" readonly placeholder="Awaiting input...">
+                        <label class="active" for="output-risk">Predicted Injury Risk Level</label>
+                    </div>
+
+                    <div class="input-field col s12 m4">
+                        <input type="text" id="output-advice" readonly placeholder="Awaiting input...">
+                        <label class="active" for="output-advice">AI Coach Recommendation</label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- ScrollSpy Target 3 -->
+        <section id="pillars-section" class="section scrollspy">
+            <h4 class="center-align">How AI Supports Sports</h4>
+
+            <div class="row">
+                <div class="col s12 m4">
+                    <div class="card hoverable">
+                        <div class="card-content">
+                            <span class="card-title blue-text text-darken-3">
+                                Performance Tracking
+                            </span>
+                            <p>
+                                Computer vision and wearable technology can analyze
+                                movement, speed, and athletic performance.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col s12 m4">
+                    <div class="card hoverable">
+                        <div class="card-content">
+                            <span class="card-title blue-text text-darken-3">
+                                Injury Prevention
+                            </span>
+                            <p>
+                                Monitoring workload and fatigue may help teams
+                                recognize when an athlete needs more recovery.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col s12 m4">
+                    <div class="card hoverable">
+                        <div class="card-content">
+                            <span class="card-title blue-text text-darken-3">
+                                Tactical Strategy
+                            </span>
+                            <p>
+                                Teams can use performance and game data to evaluate
+                                strategies and make informed decisions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Video -->
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/IbC-HtNrewE"
+                    title="AI in sports video" allowfullscreen loading="lazy">
+                </iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="page-footer blue darken-4">
+        <div class="container">
+            <h5>AI Sports Technology</h5>
+            <p>Using technology to support athletic performance, strategy, and player health.</p>
+            <p>
+                <a href="index.html">Home</a> |
+                <a href="Information.html">Information</a> |
+                <a href="FAQ.html">FAQ</a> |
+                <a href="AboutUs.html">About Us</a> |
+                <a href="ContactUs.html">Contact Us</a>
+            </p>
+        </div>
+        <div class="footer-copyright">
+            <div class="container">© 2026 AI Sports Technology</div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

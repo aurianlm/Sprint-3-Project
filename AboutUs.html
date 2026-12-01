@@ -1,0 +1,159 @@
+<!--
+SPRINT #3 NEW JAVASCRIPT FEATURE DOCUMENTATION (AboutUs.html):
+- New JS Feature #3 - Materialize 3D Carousel (Team Research Focus Showcase):
+  - HTML Carousel Structure: Lines 105 - 127 in AboutUs.html
+  - JavaScript Initialization: Lines 38 - 40 in script.js
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Us | AI Sports</title>
+
+    <!-- Materialize CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="grey lighten-4">
+
+    <!-- Navigation -->
+    <nav class="blue darken-4">
+        <div class="nav-wrapper container">
+            <a href="index.html" class="brand-logo">
+                <i class="material-icons left">sports_score</i>AI Sports
+            </a>
+            <a href="#" data-target="mobile-menu" class="sidenav-trigger">
+                <i class="material-icons">menu</i>
+            </a>
+            <ul class="right hide-on-med-and-down">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Information.html">Information</a></li>
+                <li><a href="FAQ.html">FAQ</a></li>
+                <li class="active"><a href="AboutUs.html">About Us</a></li>
+                <li><a href="ContactUs.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <ul class="sidenav" id="mobile-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Information.html">Information</a></li>
+        <li><a href="FAQ.html">FAQ</a></li>
+        <li><a href="AboutUs.html">About Us</a></li>
+        <li><a href="ContactUs.html">Contact Us</a></li>
+    </ul>
+
+    <main class="container section">
+
+        <div class="center-align">
+            <h2>About Us</h2>
+            <p class="flow-text">
+                Get to know our team members and what inspires us.
+            </p>
+        </div>
+
+        <!-- Materialize responsive team cards -->
+        <div class="row">
+
+            <!-- Lauren -->
+            <div class="col s12 m6 l4">
+                <div class="card">
+                    <div class="card-image">
+                        <img class="team-photo" src="Images/IMG_0479.JPG" alt="Lauren Auriana">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-title">Lauren Auriana</span>
+                        <p>Hometown: Mason, OH</p>
+                        <p>Sports communication and media and Nutrition major.</p>
+                        <p>I enjoy working out, spending time with friends, listening to music, and watching sports.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Jayden -->
+            <div class="col s12 m6 l4">
+                <div class="card">
+                    <div class="card-image">
+                        <img class="team-photo" src="Images/IMG_4022.JPG" alt="Jayden Walter">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-title">Jayden Walter</span>
+                        <p>Hometown: Medina, OH</p>
+                        <p>Sports communication and media major.</p>
+                        <p>I enjoy eating food, playing video games with friends, and watching football, lacrosse, and basketball.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kathryn -->
+            <div class="col s12 m6 l4">
+                <div class="card">
+                    <div class="card-image">
+                        <img class="team-photo" src="Images/IMG_1705.JPG" alt="Kathryn Scollo">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-title">Kathryn Scollo</span>
+                        <p>Hometown: Wakefield, MA</p>
+                        <p>Sports media and communications major, photography minor.</p>
+                        <p>I am on the equestrian team and enjoy working out.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- SPRINT #3 NEW JS FEATURE #3: Materialize 3D Carousel -->
+        <section class="section center-align">
+            <h4>Our Sports &amp; AI Inspiration Gallery</h4>
+            <p>Click or swipe through the sports disciplines that inspired our research.</p>
+
+            <div class="carousel">
+                <a class="carousel-item" href="#one!">
+                    <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=600&q=80" alt="Soccer Analytics">
+                </a>
+                <a class="carousel-item" href="#two!">
+                    <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=600&q=80" alt="Basketball Tracking">
+                </a>
+                <a class="carousel-item" href="#three!">
+                    <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=600&q=80" alt="Football Strategy">
+                </a>
+                <a class="carousel-item" href="#four!">
+                    <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=600&q=80" alt="Track &amp; Nutrition">
+                </a>
+                <a class="carousel-item" href="#five!">
+                    <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=600&q=80" alt="Equestrian Biomechanics">
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="page-footer blue darken-4">
+        <div class="container">
+            <h5>AI Sports Technology</h5>
+            <p>Using technology to support athletic performance, strategy, and player health.</p>
+            <p>
+                <a href="index.html">Home</a> |
+                <a href="Information.html">Information</a> |
+                <a href="FAQ.html">FAQ</a> |
+                <a href="AboutUs.html">About Us</a> |
+                <a href="ContactUs.html">Contact Us</a>
+            </p>
+        </div>
+        <div class="footer-copyright">
+            <div class="container">© 2026 AI Sports Technology</div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
